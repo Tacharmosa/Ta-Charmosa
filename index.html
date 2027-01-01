@@ -74,9 +74,12 @@ a{color:var(--accent)}
 .legenda .nome{font:italic 1.7rem var(--font-display);color:var(--accent)}
 .legenda .cargo{font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);border-top:1px solid var(--border);padding-top:.5rem}
 .legenda .faz{color:var(--muted);font-size:.9rem}
+@media(max-width:560px){
+ #listaEquipe{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #listaEquipe .centro{grid-column:auto}
+}
 @media(max-width:760px){
  .split{grid-template-columns:1fr}
- #listaEquipe{grid-template-columns:repeat(2,minmax(0,1fr))}
  #listaEquipe .centro{grid-column:auto}
  #nav{flex-wrap:wrap;gap:.4rem 1rem}
  #nav nav{margin:0;width:100%;overflow-x:auto}
